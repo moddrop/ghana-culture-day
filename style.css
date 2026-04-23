@@ -1,0 +1,168 @@
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --red: #CE1126;
+            --gold: #FCD116;
+            --green: #006B3F;
+            --dark: #0d0500;
+            --text: #f0ddb8;
+            --muted: #b89660;
+        }
+
+        body {
+            background: var(--dark);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .stripe {
+            display: flex;
+            height: 6px;
+        }
+
+        .stripe span {
+            flex: 1;
+        }
+
+        .r {
+            background: var(--red);
+        }
+
+        .g {
+            background: var(--gold);
+        }
+
+        .n {
+            background: var(--green);
+        }
+
+        header {
+            text-align: center;
+            padding: 3.5rem 2rem 2.5rem;
+            background: radial-gradient(ellipse 70% 80% at 50% 0%, #2b1200, var(--dark) 70%);
+            border-bottom: 2px solid rgba(252, 209, 22, 0.2);
+        }
+
+        .star {
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            margin: 0 auto 1.2rem;
+            filter: drop-shadow(0 0 16px rgba(252, 209, 22, 0.5));
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.6rem, 7vw, 4.5rem);
+            font-weight: 900;
+            color: var(--gold);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        main {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(252, 209, 22, 0.12);
+            border-radius: 6px;
+            padding: 1.4rem 1.6rem;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 0 1.2rem;
+            align-items: start;
+            animation: up 0.6s ease both;
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.05s;
+            border-left: 3px solid var(--red);
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.15s;
+            border-left: 3px solid var(--gold);
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.25s;
+            border-left: 3px solid var(--green);
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.35s;
+            border-left: 3px solid var(--red);
+        }
+
+        @keyframes up {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: rgba(252, 209, 22, 0.2);
+            line-height: 1;
+            padding-top: 2px;
+            min-width: 2rem;
+            text-align: right;
+        }
+
+        .card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 0.4rem;
+        }
+
+        .card p {
+            font-size: 0.92rem;
+            line-height: 1.75;
+            color: var(--muted);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--dark);
+            border-top: 2px solid var(--green);
+            font-size: 0.7rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        footer strong {
+            color: var(--gold);
+        }
